@@ -98,8 +98,5 @@ Building backend applications, AI-powered software, and practical solutions usin
   <img src="https://streak-stats.demolab.com?user=sid1r&theme=github-dark&hide_border=true" />
 </p>
 
----
 
-
----
 
