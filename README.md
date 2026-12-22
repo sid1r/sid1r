@@ -85,7 +85,7 @@ Building backend applications, AI-powered software, and practical solutions usin
 
 | 🚀 Project | 📝 Description | 🛠 Tech Stack | 📌 Status |
 |------------|----------------|---------------|-----------|
-| 🩸 **Blood Availability System** | AI-powered blood donor matching platform that intelligently connects donors, recipients, and hospitals based on blood type, location, urgency, and availability. | Python • Flask • MySQL • AI/ML | 🚧 In Development |
+|| 🔒 **Ransomware Detection System** | AI/ML-based security system that detects ransomware attacks by monitoring file activities and identifying suspicious behavior in real time. | Python • Flask • Scikit-learn • NumPy • Psutil • Watchdog | ✅ [View Project](https://github.com/sid1r/AI-Driven-Ransomware_detection_system) |
 | 🧠 **Mind Lab** | Interactive quiz platform with authentication, daily challenges, score tracking, and performance analytics. | React • Node.js • MongoDB • JWT | ✅ [View Project](https://github.com/sid1r/Mind-Lab) |
 | 💬 **Talksy** | Real-time chat application supporting instant messaging with WebSocket-based communication. | Java • WebSocket • HTML • CSS • JavaScript | ✅ [View Project](https://github.com/sid1r/Chatroom-Talksy) |
 | 🎨 **Live Cartoon Cam** | Computer vision application that transforms images into cartoon-style artwork using OpenCV. | Python • OpenCV • NumPy | ✅ [View Project](https://github.com/sid1r/live-cartoon-cam) |
