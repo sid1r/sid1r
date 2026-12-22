@@ -92,17 +92,6 @@ Building backend applications, AI-powered software, and practical solutions usin
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sid1r&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sid1r&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
----
-
 ## 🔥 Contribution Streak
 
 <p align="center">
